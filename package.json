@@ -1,0 +1,39 @@
+{
+  "name": "strapi-provider-translate-langbly",
+  "version": "1.0.0",
+  "description": "Langbly translation provider for strapi-plugin-translate. LLM-powered, Google Translate v2 compatible, 5-10x cheaper.",
+  "license": "MIT",
+  "author": "Langbly <hello@langbly.com> (https://langbly.com)",
+  "homepage": "https://langbly.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Langbly/strapi-provider-translate-langbly"
+  },
+  "main": "./lib/index.js",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "strapi",
+    "translation",
+    "translate",
+    "provider",
+    "langbly",
+    "machine-translation",
+    "llm",
+    "google-translate",
+    "i18n",
+    "localization"
+  ],
+  "dependencies": {
+    "bottleneck": "^2.19.5",
+    "node-fetch": "^2.7.0"
+  },
+  "peerDependencies": {
+    "strapi-plugin-translate": ">=1.4.0"
+  },
+  "engines": {
+    "node": ">=14 <=22",
+    "npm": ">=6.0.0"
+  }
+}
