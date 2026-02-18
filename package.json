@@ -1,7 +1,7 @@
 {
   "name": "strapi-provider-translate-langbly",
-  "version": "1.0.0",
-  "description": "Langbly translation provider for strapi-plugin-translate. LLM-powered, Google Translate v2 compatible, 5-10x cheaper.",
+  "version": "1.0.1",
+  "description": "Langbly translation provider for strapi-plugin-translate. Context-aware, Google Translate v2 compatible, 5-10x cheaper.",
   "license": "MIT",
   "author": "Langbly <hello@langbly.com> (https://langbly.com)",
   "homepage": "https://langbly.com",
@@ -20,7 +20,7 @@
     "provider",
     "langbly",
     "machine-translation",
-    "llm",
+    "machine-translation-api",
     "google-translate",
     "i18n",
     "localization"

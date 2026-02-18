@@ -2,7 +2,7 @@
 
 [Langbly](https://langbly.com) translation provider for [strapi-plugin-translate](https://github.com/Fekide/strapi-plugin-translate).
 
-LLM-powered machine translation — higher quality than Google Translate, 81–90% cheaper.
+Context-aware machine translation. Higher quality than Google Translate, 81-90% cheaper.
 
 ## Installation
 
@@ -60,7 +60,7 @@ LANGBLY_API_KEY=your_api_key_here
 
 ## Features
 
-- **LLM-powered** — Context-aware translations that understand intent
+- **Context-aware** - Translations that understand intent, not just words
 - **100+ languages** — All major languages supported
 - **All Strapi field types** — Plain text, rich text, markdown, blocks (jsonb)
 - **Rate limited** — Built-in Bottleneck rate limiter (200ms interval, 5 concurrent)
